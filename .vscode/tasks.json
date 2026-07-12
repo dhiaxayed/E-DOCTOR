@@ -1,0 +1,34 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"type": "shell",
+			"label": "Install dependencies with pnpm",
+			"command": "pnpm install",
+			"group": "build",
+			"isBackground": false
+		},
+		{
+			"type": "shell",
+			"label": "Typecheck",
+			"command": "npm run typecheck",
+			"group": "build",
+			"isBackground": false,
+			"problemMatcher": "$tsc"
+		},
+		{
+			"type": "shell",
+			"label": "Lint",
+			"command": "npm run lint",
+			"group": "build",
+			"isBackground": false
+		},
+		{
+			"type": "shell",
+			"label": "Build",
+			"command": "npm run build",
+			"group": "build",
+			"isBackground": false
+		}
+	]
+}

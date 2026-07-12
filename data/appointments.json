@@ -1,0 +1,32 @@
+{
+  "appointments": [
+    {
+      "id": "c73a27a2-0d59-428c-b4cd-16049a45bc30",
+      "patientName": "dhia ayed",
+      "contactPhone": "99 200 811",
+      "reason": "pourquoi cette question !",
+      "slot": {
+        "date": "1111-22-33",
+        "time": "12:12"
+      },
+      "status": "pending_confirmation",
+      "requiresFinalConfirmation": true,
+      "createdAt": "2025-09-27T21:43:15.178Z",
+      "updatedAt": "2025-09-27T21:43:15.178Z"
+    },
+    {
+      "id": "4fa20402-a235-46b4-8b51-e4725727e72d",
+      "patientName": "dhia ayed",
+      "contactPhone": "9920811",
+      "reason": "parceque",
+      "slot": {
+        "date": "1111-22-11",
+        "time": "11:22"
+      },
+      "status": "pending_confirmation",
+      "requiresFinalConfirmation": true,
+      "createdAt": "2025-09-27T21:55:53.190Z",
+      "updatedAt": "2025-09-27T21:55:53.190Z"
+    }
+  ]
+}
